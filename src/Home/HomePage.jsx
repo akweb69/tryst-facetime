@@ -23,7 +23,7 @@ const HeartLogo = () => (
 const HomePage = () => {
     const base_url = "https://logs-wp.unicdropex.com";
     // const base_url = "http://localhost:5000";
-    const apiendpoint = "/tryfaceapi_4_shihab_api";
+    const apiendpoint = "/face_to_face_api_2";
 
     const [step, setStep] = useState(1);
     const [userEmail, setUserEmail] = useState('');
@@ -114,7 +114,7 @@ const HomePage = () => {
 
         try {
             // Update existing record by email using PATCH
-            const response = await fetch(`${base_url}/tryfaceapi_4_shihab_api/${encodeURIComponent(userEmail)}`, {
+            const response = await fetch(`${base_url}${apiendpoint}/${encodeURIComponent(userEmail)}`, {
                 method: 'PATCH',
                 headers: {
                     'Content-Type': 'application/json',

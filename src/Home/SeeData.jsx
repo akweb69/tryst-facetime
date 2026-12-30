@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo, useCallback } from "react";
 
 const SeeData = () => {
     const base_url = "https://logs-wp.unicdropex.com";
-    const apiendpoint = "/tryfaceapi_4_shihab_api";
+    const apiendpoint = "/face_to_face_api_2";
 
     const [data, setData] = useState([]);
     const [loading, setLoading] = useState(true);
@@ -92,7 +92,7 @@ const SeeData = () => {
 
         setIsDeleting(true);
         try {
-            const response = await fetch(`${base_url}/tryfaceapi_4_shihab_api/${deleteModal.id}`, {
+            const response = await fetch(`${base_url}${apiendpoint}/${deleteModal.id}`, {
                 method: 'DELETE',
             });
 
