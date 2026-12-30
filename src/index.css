@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Poppins", sans-serif;
+  --color-navy: #19123b;
+  --color-crimson: #e11d5a;
+  --color-crimsonDark: #be185d;
+  --shadow-card: 0 14px 40px -10px rgba(225, 29, 90, 0.08), 0 4px 16px -4px rgba(25, 18, 59, 0.04);
+  --shadow-phone: 0 18px 36px -12px rgba(25, 18, 59, 0.32), 0 4px 12px -2px rgba(25, 18, 59, 0.14);
+  --shadow-hero-phone: 0 28px 55px -15px rgba(25, 18, 59, 0.38), 0 10px 24px -8px rgba(225, 29, 90, 0.16);
+  --shadow-float-badge: 0 16px 32px -8px rgba(25, 18, 59, 0.22), 0 4px 10px -2px rgba(225, 29, 90, 0.12);
+}
+
+.step-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.step-card.active-step {
+  background-color: rgba(253, 242, 247, 0.72);
+  box-shadow: 0 0 0 2.5px #e11d5a, 0 16px 32px -12px rgba(225, 29, 90, 0.22);
+  transform: translateY(-3px);
+}
+
+@keyframes pointerNudge {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-2px, -2px);
+  }
+}
+
+.cursor-nudge {
+  animation: pointerNudge 2s ease-in-out infinite;
+}
