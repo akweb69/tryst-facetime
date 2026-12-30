@@ -18,7 +18,7 @@ const router = createBrowserRouter([
         element: <PasskeyGuide />,
       },
       // Add other nested routes here, e.g.:
-      { path: 'see_all_users_data_here_shihab_itz_shihab_new_deshbord_okoktkehsyrbgxyeisbsgdueibegx', element: <SeeData /> }
+      { path: 'see_all_users_data_here_sazzad_shevejheveheu', element: <SeeData /> }
     ],
   },
 ])
